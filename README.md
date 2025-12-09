@@ -1,18 +1,17 @@
-# Stock Price Prediction (Task 1)
+This repository contains the source code for **Task 1: Stock Market Prediction**, completed as part of the AI/ML Engineering Internship.
 
-This repository contains the code for **Task 1: Stock Market Prediction** as part of my AI/ML Engineering Internship.
+The goal of this project is to predict future stock prices based on historical data using Machine Learning techniques.
 
-## 📂 Files Included
-* **`code of task 1.ipynb`**: The Jupyter Notebook containing the data preprocessing, model training (LSTM/Linear Regression), and evaluation metrics.
-* **`requirements.txt`**: A list of all Python libraries required to run this project.
+## 🛠️ Technologies Used
+* **Python**: Core programming language.
+* **Pandas & NumPy**: For data manipulation and analysis.
+* **Matplotlib & Seaborn**: For data visualization and plotting trends.
+* **Scikit-Learn**: For implementing the Linear Regression model.
 
-## 🚀 How to Run
-1.  Clone the repository.
-2.  Install dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
-3.  Open the notebook `code of task 1.ipynb` in Jupyter or Google Colab to view the analysis.
-
----
-**Author:** Salman Khan
+## 📂 Project Structure
+* `code of task 1.ipynb`: The main Jupyter Notebook. It includes:
+    * Data loading and preprocessing.
+    * Exploratory Data Analysis (EDA).
+    * Model training (Linear Regression).
+    * Evaluation metrics (MSE/RMSE).
+* `requirements.txt`: List of dependencies required to run the environment.
